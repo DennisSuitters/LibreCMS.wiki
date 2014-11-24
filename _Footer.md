@@ -1,0 +1,1 @@
+Libr8 is (c)opyleft, GPLv3 Licensed by [StudioJunkyard](http://www.studiojunkyard.com/).
