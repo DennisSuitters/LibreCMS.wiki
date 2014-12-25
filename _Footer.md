@@ -1,1 +1,1 @@
-![Libr8](images/footer_libr8.png) is (c)opyleft, GPLv3 Licensed by [StudioJunkyard](http://www.studiojunkyard.com/).
+![LibreCMS](images/footer_librecms.png) is (c)opyleft, GPLv3 Licensed by [StudioJunkyard](http://www.studiojunkyard.com/).
