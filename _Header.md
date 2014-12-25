@@ -1,1 +1,1 @@
-![(images/librecms.png)]
+[(images/librecms.png)]
