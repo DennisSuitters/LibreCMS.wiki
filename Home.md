@@ -10,7 +10,7 @@ First incarnations were written using PHP, MySQL, jQuery, and our own custom CSS
 ###REQUIREMENTS:
 LibreCMS has been written to be as server friendly as possible, but does have a few requirements which must be met before it will work correctly.
 
-LibreCMS, should run on any server that supports PHP and PDO. At this time Libr8 has only been tested with Apache, and nGinx on both Local and Live Server setups. LibreCMS has NOT been tested, to our knowledge, with Microsoft's IIS. If you have tried using Libr8 with IIS, please let us know so we can confirm or fix issue's.
+LibreCMS, should run on any server that supports PHP and PDO. At this time LibreCMS has only been tested with Apache, and nGinx on both Local and Live Server setups. LibreCMS has NOT been tested, to our knowledge, with Microsoft's IIS. If you have tried using LibreCMS with IIS, please let us know so we can confirm or fix issue's.
 
 LibreCMS, requires **mod-rewrite** (or similar URL Rewriting for IIS), as per Apache mod-rewrite or via nGinx, with this the system simply won't work.
 
