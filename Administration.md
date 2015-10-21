@@ -18,6 +18,10 @@ The Statistics Page displays information collected by LibreCMS, and if a Google 
 
 [[images/admin.pages.png]]
 
+#####Edit:
+
+[[images/admin.pages.edit.png]]
+
 ####Content Page:
 The Content Page has two View types that can be chosen, "Cards", and "List":
 
@@ -55,3 +59,63 @@ The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fu
 #####Booking Edit:
 
 [[images/admin.bookings.edit.png]]
+
+####Orders:
+
+[[images/admin.orders.png]]
+
+#####Edit:
+
+[[images/admin.orders.edit.png]]
+
+####Media:
+
+[[images/admin.media.png]]
+
+####Messages:
+The Messages area is currently still being worked on.
+
+[[images/admin.messages.png]]
+
+####Accounts:
+The Content Page has two View types that can be chosen, "Cards", and "List":
+
+#####Cards:
+
+[[images/admin.accounts.cards.png]]
+
+#####List:
+
+[[images/admin.accounts.list.png]]
+
+#####Edit:
+
+[[images/admin.accounts.edit.png]]
+
+
+####Preferences:
+
+#####Theme:
+
+[[images/admin.preferences.theme.png]]
+
+#####Contact:
+
+[[images/admin.preferences.contact.png]]
+
+#####Interface:
+
+[[images/admin.preferences.interface.png]]
+
+#####Banking:
+
+[[images/admin.preferences.banking.png]]
+
+#####SEO:
+
+[[images/admin.preferences.seo]]
+
+#####Security:
+The Security area is currently still be worked on.
+
+[[images/admin.preferences.security.png]]
