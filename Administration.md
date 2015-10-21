@@ -113,7 +113,7 @@ The Content Page has two View types that can be chosen, "Cards", and "List":
 
 #####SEO:
 
-[[images/admin.preferences.seo]]
+[[images/admin.preferences.seo.png]]
 
 #####Security:
 The Security area is currently still be worked on.
