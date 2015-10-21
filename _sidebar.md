@@ -1,4 +1,4 @@
-# My menu
+# LibreCMS Easy Access Menu
 * [Home][home]
 * [Administration][admin]
 * [Themes][themes]
