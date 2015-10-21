@@ -43,7 +43,8 @@ The image below, indicates what is editable in the Content Page. Some sections d
 ####Bookings Page:
 The Bookings Page as two View types that can be chosen, "Calendar", and "List":
 
-#####Calendar, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
+#####Calendar:
+The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
 
 [[images/admin.bookings.calendar.png]]
 
