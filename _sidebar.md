@@ -1,5 +1,5 @@
 # LibreCMS Menu
-* [About/Requirements/Setup][about]
+* [About, Requirements & Setup][about]
 * [Administration][admin]
 * [Themes][themes]
 * [Editing Themes][themesediting]
