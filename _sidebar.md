@@ -6,7 +6,7 @@
 * [Using Theme Tags][themesmarkup]
 * [Themes Tags Appendix][themesappendix]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/StudioJunkyard/LibreCMS/wiki
 [admin]: https://github.com/StudioJunkyard/LibreCMS/wiki/Administration
 [themes]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes
 [themesediting]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes-Editing
