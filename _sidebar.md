@@ -1,12 +1,12 @@
 # LibreCMS Menu
-* [Home][home]
+* [About/Requirements/Setup][about]
 * [Administration][admin]
 * [Themes][themes]
 * [Editing Themes][themesediting]
 * [Using Theme Tags][themesmarkup]
 * [Themes Tags Appendix][themesappendix]
 
-[home]: https://github.com/StudioJunkyard/LibreCMS/wiki
+[about]: https://github.com/StudioJunkyard/LibreCMS/wiki
 [admin]: https://github.com/StudioJunkyard/LibreCMS/wiki/Administration
 [themes]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes
 [themesediting]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes-Editing
