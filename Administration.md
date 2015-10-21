@@ -31,6 +31,26 @@ Content can be added using the "Add" button, and choosing the Content Type you w
 
 [[images/admin.content.add.png]]
 
-You can use "Show" to display only one type of Content:
+You can use "Show" to display only one type of Content (in case your confused when using LibreCMS that not all Content Type's are shown, it's because only Content Type's that have been created via "Add" are shown):
 
 [[images/admin.content.show.png]]
+
+#####Content Edit:
+The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
+
+[[images/admin.content.edit.png]]
+
+####Bookings Page:
+The Bookings Page as two View types that can be chosen, "Calendar", and "List":
+
+#####Calendar, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
+
+[[images/admin.bookings.calendar.png]]
+
+#####List:
+
+[[images/admin.bookings.list.png]]
+
+#####Booking Edit:
+
+[[images/admin.bookings.edit.png]]
