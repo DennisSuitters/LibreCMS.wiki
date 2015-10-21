@@ -119,3 +119,8 @@ The Content Page has two View types that can be chosen, "Cards", and "List":
 The Security area is currently still be worked on.
 
 [[images/admin.preferences.security.png]]
+
+####Activity:
+The Activity Page is, essentially a simple Logs page that is stored in the Database, shows who edited Content Items, and in some cases allows Content Changes to be Reversed.
+
+[[images/admin.activity.png]]
