@@ -1,7 +1,4 @@
-[[images/librecms.png]]  
-is a **Free** Open Source Content Management System.
-
-Built utilising [PHP](http://php.net/), PDO, [jQuery](http://jquery.com/), [Bootstrap](http://getbootstrap.com/), and [LibreICONS](https://github.com/StudioJunkyard/LibreICONS).
+LibreCMS is Built utilising [PHP](http://php.net/), PDO, [jQuery](http://jquery.com/), [Bootstrap](http://getbootstrap.com/), and [LibreICONS](https://github.com/StudioJunkyard/LibreICONS).
 
 LibreCMS came about originally for the need of producing Website's for [StudioJunkyard](http://studiojunkyard.com/) client's, and not wanting to recreate similar backends for each client that usually end up doing the same things.
 
