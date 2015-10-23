@@ -7,7 +7,8 @@ Firstly, let's explore the folder and file structure.
 Themes are stored in the layout/ in their own folder labelled as the name of the theme without spaces or special characters.
 The "theme.ini" file contains the theme information like the "Name" of the theme, the "Creator". The Default theme .ini file is set out as below:
 
-```title = "Default-Bootstrap"
+```
+title = "Default-Bootstrap"
 version = "v140706"
 creator = "Studio Junkyard"
 creator_url = "http://www.studiojunkyard.com/"
