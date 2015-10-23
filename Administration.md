@@ -4,31 +4,28 @@ The Administration Area uses a Modified Bootstrap for styling.
 
 We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for the front end, and have purposely kept the styling from the Front End and Administration seperate so they don't conflict.
 
-#####Login Page:
-
+###Login Page:
 [[images/admin.login.png]]
 
-#####Statistics Page:
+###Statistics Page:
 
 The Statistics Page displays information collected by LibreCMS, and if a Google Client ID is entered in the SEO Section of the Preferences Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
 [[images/admin.statistics.png]]
 
-#####Pages Page:
-
+###Pages Page:
 [[images/admin.pages.png]]
 
-######Edit:
-
+####Edit:
 [[images/admin.pages.edit.png]]
 
-#####Content Page:
+###Content Page:
 The Content Page has two View types that can be chosen, "Cards", and "List":
 
-######Cards:
+####Cards:
 [[images/admin.content.cards.png]]
 
-######List:
+####List:
 [[images/admin.content.list.png]]
 
 Content can be added using the "Add" button, and choosing the Content Type you wish to add. You will be taken to the Editing page for the newly created content:
@@ -39,88 +36,74 @@ You can use "Show" to display only one type of Content (in case your confused wh
 
 [[images/admin.content.show.png]]
 
-######Content Edit:
+####Content Edit:
 The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
 
 [[images/admin.content.edit.png]]
 
-#####Bookings Page:
+###Bookings Page:
 The Bookings Page as two View types that can be chosen, "Calendar", and "List":
 
-######Calendar:
+####Calendar:
 The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
 
 [[images/admin.bookings.calendar.png]]
 
-######List:
-
+####List:
 [[images/admin.bookings.list.png]]
 
-######Booking Edit:
-
+####Booking Edit:
 [[images/admin.bookings.edit.png]]
 
-#####Orders:
-
+###Orders:
 [[images/admin.orders.png]]
 
-######Edit:
-
+####Edit:
 [[images/admin.orders.edit.png]]
 
-#####Media:
-
+###Media:
 [[images/admin.media.png]]
 
-#####Messages:
+###Messages:
 The Messages area is currently still being worked on.
 
 [[images/admin.messages.png]]
 
-#####Accounts:
+###Accounts:
 The Content Page has two View types that can be chosen, "Cards", and "List":
 
-######Cards:
-
+####Cards:
 [[images/admin.accounts.cards.png]]
 
-######List:
-
+####List:
 [[images/admin.accounts.list.png]]
 
-######Edit:
-
+####Edit:
 [[images/admin.accounts.edit.png]]
 
 
-#####Preferences:
-
-######Theme:
-
+###Preferences:
+####Theme:
 [[images/admin.preferences.theme.png]]
 
-######Contact:
-
+####Contact:
 [[images/admin.preferences.contact.png]]
 
-######Interface:
-
+####Interface:
 [[images/admin.preferences.interface.png]]
 
-######Banking:
-
+####Banking:
 [[images/admin.preferences.banking.png]]
 
-######SEO:
-
+####SEO:
 [[images/admin.preferences.seo.png]]
 
-######Security:
+####Security:
 The Security area is currently still be worked on.
 
 [[images/admin.preferences.security.png]]
 
-#####Activity:
+###Activity:
 The Activity Page is, essentially a simple Logs page that is stored in the Database, shows who edited Content Items, and in some cases allows Content Changes to be Reversed.
 
 [[images/admin.activity.png]]
