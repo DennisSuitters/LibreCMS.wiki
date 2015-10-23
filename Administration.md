@@ -6,32 +6,32 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
 
  * [Login Page](#login-page)
  * [Statistics Page](#statistics-page)
- * Pages Page
- * * Edit
- * Content Page
- * * Cards View
- * * List View
- * * Edit Content Page
- * Bookings Page
- * * Calender View
- * * List View
- * * Edit Booking
- * Orders
- * * Edit Order
- * Media
- * Messages
- * Accounts
- * * Card View
- * * List View
- * * Edit Account
- * Preferences
- * * Theme
- * * Contact
- * * Interface
- * * Banking
- * * SEO
- * * Security
- * Activity
+ * [Pages Page](#pages-page)
+ ** [Edit]()
+ * [Content Page]()
+ ** [Cards View]()
+ ** [List View]()
+ ** [Edit Content Page]()
+ * [Bookings Page]()
+ ** [Calender View]()
+ ** [List View]()
+ ** [Edit Booking]()
+ * [Orders]()
+ ** [Edit Order]()
+ * [Media]()
+ * [Messages]()
+ * [Accounts]()
+ ** [Card View]()
+ ** [List View]()
+ ** [Edit Account]()
+ * [Preferences]()
+ ** [Theme]()
+ ** [Contact]()
+ ** [Interface]()
+ ** [Banking]()
+ ** [SEO]()
+ ** [Security]()
+ * [Activity]()
 
 ###Statistics Page:
 The Statistics Page displays information collected by LibreCMS, and if a Google Client ID is entered in the SEO Section of the Preferences Page, and Enabled, will display some Google Analytics Statistics, as shown below.
@@ -41,7 +41,7 @@ The Statistics Page displays information collected by LibreCMS, and if a Google 
 ###Pages Page:
 [[images/admin.pages.png]]
 
-####Edit:
+####Pages Edit:
 [[images/admin.pages.edit.png]]
 
 ###Content Page:
