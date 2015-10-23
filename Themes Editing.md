@@ -64,3 +64,15 @@ The `[settings]` section of theme.ini controls different aspects depending on th
 `booking_error` holds the html markup, including classes when a booking is unsuccessful.
 
 `booking_info` holds the html markup, including classes when there isn't an actual error, but other information needs to be displayed.
+
+`comment_success`
+
+`comment_error`
+
+`cart_empty`
+
+`cart_success`
+
+`cart_error`
+
+`cart_suspend`
