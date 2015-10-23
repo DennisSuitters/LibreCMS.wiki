@@ -43,7 +43,7 @@ The "theme.jpg" image is displayed in the Theme Chooser so a preview can be show
 
 The [settings] section of theme.ini controls different aspects depending on the CSS Framework used to display content on the Main, or Front End area's, and enables Theme editors to change notifications, and special formatting depending on how the chosen Framework needs to format displayed markup.
 
-`````notification_error/success/info````: dictate what CSS Class names the system will swap to depending on user actions, and notifications the system needs to give. Normally, the Error message will have a ````<div id="notification_error" class="hidden">There was an issue</div>```` The system will target the id "notification_error", and swap out the hidden class name for "alert alert-danger animated fadeInDown". These classes belong to Bootstrap, and LibreICONS for the Animation.
+````notification_error/success/info````: dictate what CSS Class names the system will swap to depending on user actions, and notifications the system needs to give. Normally, the Error message will have a ````<div id="notification_error" class="hidden">There was an issue</div>```` The system will target the id "notification_error", and swap out the hidden class name for "alert alert-danger animated fadeInDown". These classes belong to Bootstrap, and LibreICONS for the Animation.
 
 ````notification_remove````: holds the class names to use if an area needs to be removed, say for e.g. a sucessful result occurs when making a booking, or sending a contact message.
 
