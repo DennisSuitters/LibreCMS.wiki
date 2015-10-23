@@ -6,7 +6,7 @@
 * [Using Theme Tags][themesmarkup]
 * [Themes Tags Appendix][themesappendix]
 
-[about]: https://github.com/StudioJunkyard/LibreCMS/wiki
+[about]: https://github.com/StudioJunkyard/LibreCMS/wiki/About,-Requirements-&-Setup
 [admin]: https://github.com/StudioJunkyard/LibreCMS/wiki/Administration
 [themes]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes
 [themesediting]: https://github.com/StudioJunkyard/LibreCMS/wiki/Themes-Editing
