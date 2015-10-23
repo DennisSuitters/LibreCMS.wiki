@@ -7,7 +7,7 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
  * [Login Page](#login-page)
  * [Statistics Page](#statistics-page)
  * [Pages Page](#pages-page)
- ** [Edit]()
+ ** [Edit](#pages-edit)
  * [Content Page]()
  ** [Cards View]()
  ** [List View]()
@@ -47,10 +47,10 @@ The Statistics Page displays information collected by LibreCMS, and if a Google 
 ###Content Page:
 The Content Page has two View types that can be chosen, "Cards", and "List":
 
-####Cards:
+####Content Cards View:
 [[images/admin.content.cards.png]]
 
-####List:
+####Content List View:
 [[images/admin.content.list.png]]
 
 Content can be added using the "Add" button, and choosing the Content Type you wish to add. You will be taken to the Editing page for the newly created content:
@@ -69,12 +69,12 @@ The image below, indicates what is editable in the Content Page. Some sections d
 ###Bookings Page:
 The Bookings Page as two View types that can be chosen, "Calendar", and "List":
 
-####Calendar:
+####Bookings Calendar View:
 The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
 
 [[images/admin.bookings.calendar.png]]
 
-####List:
+####Bookings List View:
 [[images/admin.bookings.list.png]]
 
 ####Booking Edit:
@@ -83,7 +83,7 @@ The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fu
 ###Orders:
 [[images/admin.orders.png]]
 
-####Edit:
+####Order Edit:
 [[images/admin.orders.edit.png]]
 
 ###Media:
@@ -97,33 +97,32 @@ The Messages area is currently still being worked on.
 ###Accounts:
 The Content Page has two View types that can be chosen, "Cards", and "List":
 
-####Cards:
+####Account Cards View:
 [[images/admin.accounts.cards.png]]
 
-####List:
+####Account List View:
 [[images/admin.accounts.list.png]]
 
-####Edit:
+####Account Edit:
 [[images/admin.accounts.edit.png]]
 
-
 ###Preferences:
-####Theme:
+####Preferences Theme:
 [[images/admin.preferences.theme.png]]
 
-####Contact:
+####Preferences Contact:
 [[images/admin.preferences.contact.png]]
 
-####Interface:
+####Preferences Interface:
 [[images/admin.preferences.interface.png]]
 
-####Banking:
+####Preferences Banking:
 [[images/admin.preferences.banking.png]]
 
-####SEO:
+####Preferences SEO:
 [[images/admin.preferences.seo.png]]
 
-####Security:
+####Preferences Security:
 The Security area is currently still be worked on.
 
 [[images/admin.preferences.security.png]]
