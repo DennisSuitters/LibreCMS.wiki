@@ -4,11 +4,36 @@ The Administration Area uses a Modified Bootstrap for styling.
 
 We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for the front end, and have purposely kept the styling from the Front End and Administration seperate so they don't conflict.
 
-###Login Page:
-[[images/admin.login.png]]
+ * [Login Page](https://github.com/StudioJunkyard/LibreCMS/wiki/Administration#login-page)
+ * Statistics Page
+ * Pages Page
+ * * Edit
+ * Content Page
+ * * Cards View
+ * * List View
+ * * Edit Content Page
+ * Bookings Page
+ * * Calender View
+ * * List View
+ * * Edit Booking
+ * Orders
+ * * Edit Order
+ * Media
+ * Messages
+ * Accounts
+ * * Card View
+ * * List View
+ * * Edit Account
+ * Preferences
+ * * Theme
+ * * Contact
+ * * Interface
+ * * Banking
+ * * SEO
+ * * Security
+ * Activity
 
 ###Statistics Page:
-
 The Statistics Page displays information collected by LibreCMS, and if a Google Client ID is entered in the SEO Section of the Preferences Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
 [[images/admin.statistics.png]]
