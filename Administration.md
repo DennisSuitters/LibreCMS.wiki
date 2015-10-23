@@ -4,8 +4,8 @@ The Administration Area uses a Modified Bootstrap for styling.
 
 We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for the front end, and have purposely kept the styling from the Front End and Administration seperate so they don't conflict.
 
- * [Login Page](https://github.com/StudioJunkyard/LibreCMS/wiki/Administration#login-page)
- * Statistics Page
+ * [Login Page](#login-page)
+ * [Statistics Page](#statistics-page)
  * Pages Page
  * * Edit
  * Content Page
