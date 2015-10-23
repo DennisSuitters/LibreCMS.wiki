@@ -1,5 +1,5 @@
 [[images/librecms.png]]  
-is a **Free** Open Source Content Management System that uses PHP, PDO (built and test with MySQL), uses jQuery, Bootstrap and other Open Source Projects listed below:
+is a **Free** Open Source Content Management System that ustilises other Open Source Projects as list below:
 
  * [PHP](http://php.net/)
  * [MySQL](https://www.mysql.com/)
