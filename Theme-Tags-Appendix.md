@@ -1,24 +1,24 @@
-````<block include="file.html">````
+````<block include="file.html">
 
-````<block inbed="type"></block>````
+````<block inbed="type"></block>
 
-````<settings>````
+````<settings>
 
-````<print content="id">````
+````<print content="id">
 
-````<item></item>````
+````<item></item>
 
-````<items></items>````
+````<items></items>
 
-````<cost></cost>````
+````<cost></cost>
 
-````<controls></controls>````
+````<controls></controls>
 
-````<view></view>````
+````<view></view>
 
-````<inventory></inventory>````
+````<inventory></inventory>
 
-````<service></service>````
+````<service></service>
 
-````<author></author>````
+````<author></author>
 
