@@ -1,6 +1,6 @@
 LibreCMS is Built utilising [PHP](http://php.net/), PDO, [jQuery](http://jquery.com/), [Bootstrap](http://getbootstrap.com/), and [LibreICONS](https://github.com/StudioJunkyard/LibreICONS).
 
-LibreCMS came about originally for the need of producing Website's for [StudioJunkyard](http://studiojunkyard.com/) client's, and not wanting to recreate similar backends for each client that usually end up doing the same things.
+LibreCMS originally came about from the need of producing Website's for [StudioJunkyard](http://studiojunkyard.com/) client's, and not wanting to recreate similar backends for each client that usually end up doing very similar things.
 
 First incarnations were written using PHP, MySQL, jQuery, and our own custom CSS. This latest incarnation now uses Bootstrap for Administration styling, but is capable of using any FrontEnd CSS Framework, and even any Javascript Framework.
 
@@ -20,11 +20,22 @@ Here's a rundown of requirement's:
 ####INSTALLATION:
 Installing LibreCMS, is very easy, and can be done two ways:
 
-1. Transfer the files to where your site is hosted.
-2. Create a PDO compatible Database, we usually use PHPMyAdmin and MySQL, and import the "libre.sql" file found in the "core/" folder. Take note of the Database Name, Username, and Password.
-3. Here is where you can choose how you want to do your install.
-3.1 Open the URL of your site. LibreCMS will detect either if the "core/config.ini" file exists, or contains information that fails the Database Connection, and take you to an Installation Page. The Installation Page will check if the Requirements for LibreCMS are available or set in your servers configuration.
-3.2 Edit the file "core/config.ini". Change "driver" if your using a Database system other than MySQL. Change "schema" to the Database Name you chose. Change "username" to the Username you chose, and "password" to your chosen Password. Then edit the URL option to reflect your current domain folder if your using LibreCMS in a folder other than the default domain folder.
-4. Change file permissions to read only, usually 0644 for all folders except "media/"" and it's subfolders, it should be 0755.
-5. Login to LibreCMS using "admin/admin" (if you used the 3.2 method above), or the "username/password" you choose using the 3.1 step above, as the Username/Password, and change the Password and/or the Username. You can optionally add accounts, and set their Rank to create other Administration accounts.
-6. Start adding content, and editing other site paramaters in the Preferences page.
+##### Manual Installation:
+- Transfer the files to where your site is hosted.
+- Set the File and Folder Permissions, we recommend 0755.
+- Make sure that "core/config.ini" doesn't exist. If so, simply delete it.
+- Create a PDO compatible Database, we usually use PHPMyAdmin and MySQL, and import the "libre.sql" file found in the "core/" folder. Take note of the Database Name, Username, and Password.
+- Open the URL of your site.
+- Check "Manual Install" in the Database Options Section. This bypasses the Database Import, as you've already imported the database in a previous step.
+- Edit the other options in the Database Options Section, and below Sections.
+- Follow the rest of the on-page instructions.
+
+##### Auto Installation:
+- Transfer the files to where your site is hosted.
+- Set the File and Folder Permissions, we recommend 0755.
+- Make sure that "core/config.ini" doesn't exist. If so, simply delete it.
+- Create a PDO compatible Database, we usually use PHPMyAdmin and MySQL. Take not of the Database Name, Username, and Password.
+- Open the URL of your site.
+- Make sure "Manual Install" isn't checked. This makes sure that the Installer Imports the Database.
+- Edit the other options in the Sections.
+- Follow the rest of the on-page instructions.

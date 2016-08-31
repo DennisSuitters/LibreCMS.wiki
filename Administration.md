@@ -38,10 +38,14 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
 [[images/admin.login.png]]
 [Top](#top)
 
-###Statistics Page:
-The Statistics Page displays information collected by LibreCMS, and if a Google Client ID is entered in the SEO Section of the Preferences Page, and Enabled, will display some Google Analytics Statistics, as shown below.
+###Dashboard Page:
+The Dashboard Page displays some information collected by LibreCMS, and if a Google Client ID is entered in the Dashboard Settings Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
-[[images/admin.statistics.png]]
+#### Dashboard Main Page:
+[[images/admin.dashboard.png]]
+
+#### Dashboard Settings Page:
+[[images/admin.dashboard.settings.png]]
 [Top](#top)
 
 ###Pages Page:
