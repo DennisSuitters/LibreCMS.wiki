@@ -156,17 +156,14 @@ The Messages area is currently still being worked on.
 [Top](#top)
 
 ###Preferences:
-#####Preferences Theme:
-[[images/admin.preferences.theme.png]]
+#####Preferences Themes:
+[[images/admin.preferences.themes.png]]
 
 #####Preferences Contact:
 [[images/admin.preferences.contact.png]]
 
 #####Preferences Interface:
 [[images/admin.preferences.interface.png]]
-
-#####Preferences Banking:
-[[images/admin.preferences.banking.png]]
 
 #####Preferences SEO:
 [[images/admin.preferences.seo.png]]
