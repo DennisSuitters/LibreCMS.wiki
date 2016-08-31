@@ -78,7 +78,23 @@ Content can be added using the "Add" button, and choosing the Content Type you w
 ####Content Edit:
 The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
 
-[[images/admin.content.edit.png]]
+#####Content Edit Content:
+[[images/admin.content.edit.content.png]]
+
+#####Content Edit Images:
+[[images/admin.content.edit.images.png]]
+
+#####Content Edit Comments:
+[[images/admin.content.edit.comments.png]]
+
+#####Content Edit Reviews:
+[[images/admin.content.edit.reviews.png]]
+
+#####Content Edit SEO:
+[[images/admin.content.edit.seo.png]]
+
+#####Content Edit Settings:
+[[images/admin.content.edit.settings.png]]
 
 ####Content Settings:
 [[images/admin.content.settings.png]]
