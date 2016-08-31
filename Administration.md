@@ -103,7 +103,7 @@ The image below, indicates what is editable in the Content Page. Some sections d
 ###Bookings Page:
 The Bookings Page as two View types that can be chosen, "Calendar", and "List":
 
-[[images/admin.bookings.calendar.png]]
+[[images/admin.bookings.png]]
 
 ####Bookings Edit:
 [[images/admin.bookings.edit.png]]
