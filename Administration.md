@@ -41,63 +41,70 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
 ###Dashboard Page:
 The Dashboard Page displays some information collected by LibreCMS, and if a Google Client ID is entered in the Dashboard Settings Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
-#### Dashboard Main Page:
+#### Dashboard:
 [[images/admin.dashboard.png]]
 
-#### Dashboard Settings Page:
+#### Dashboard Settings:
 [[images/admin.dashboard.settings.png]]
 [Top](#top)
 
-###Pages Page:
+###Pages:
 [[images/admin.pages.png]]
 
-####Pages Edit:
-[[images/admin.pages.edit.png]]
+####Pages Edit Content:
+[[images/admin.pages.edit.content.png]]
+
+####Pages Edit Images:
+[[images/admin.pages.edit.images.png]]
+
+####Pages Edit SEO:
+[[images/admin.pages.edit.seo.png]]
+
+####Pages Edit Settings:
+[[images/admin.pages.edit.settings.png]]
+
+####Pages Settings:
+[[images/admin.pages.settings.png]]
 [Top](#top)
 
-###Content Page:
-The Content Page has two View types that can be chosen, "Cards", and "List":
+###Content:
 
-####Content Cards View:
-[[images/admin.content.cards.png]]
-
-####Content List View:
-[[images/admin.content.list.png]]
+[[images/admin.content.png]]
 
 Content can be added using the "Add" button, and choosing the Content Type you wish to add. You will be taken to the Editing page for the newly created content:
 
 [[images/admin.content.add.png]]
 
-You can use "Show" to display only one type of Content (in case your confused when using LibreCMS that not all Content Type's are shown, it's because only Content Type's that have been created via "Add" are shown):
-
-[[images/admin.content.show.png]]
-
 ####Content Edit:
 The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
 
 [[images/admin.content.edit.png]]
+
+####Content Settings:
+[[images/admin.content.settings.png]]
 [Top](#top)
 
 ###Bookings Page:
 The Bookings Page as two View types that can be chosen, "Calendar", and "List":
 
-####Bookings Calendar View:
-The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fullcalendar) addon:
-
 [[images/admin.bookings.calendar.png]]
 
-####Bookings List View:
-[[images/admin.bookings.list.png]]
-
-####Booking Edit:
+####Bookings Edit:
 [[images/admin.bookings.edit.png]]
+
+####Bookings Settings:
+[[images/admin.bookings.settings.png]]
 [Top](#top)
 
 ###Orders:
 [[images/admin.orders.png]]
 
-####Order Edit:
+####Orders Edit:
 [[images/admin.orders.edit.png]]
+
+####Orders Settings:
+[[images/admin.orders.settings.png]]
+
 [Top](#top)
 
 ###Media:
@@ -108,19 +115,19 @@ The Calendar display, uses the [FullCalendar](https://github.com/fullcalendar/fu
 The Messages area is currently still being worked on.
 
 [[images/admin.messages.png]]
+
+####Messages Settings:
+[[images/admin.messages.settings.png]]
 [Top](#top)
 
 ###Accounts:
-The Content Page has two View types that can be chosen, "Cards", and "List":
+[[images/admin.accounts.png]]
 
-####Account Cards View:
-[[images/admin.accounts.cards.png]]
-
-####Account List View:
-[[images/admin.accounts.list.png]]
-
-####Account Edit:
+####Accounts Edit:
 [[images/admin.accounts.edit.png]]
+
+####Accounts Settings:
+[[images/admin.accounts.settings.png]]
 [Top](#top)
 
 ###Preferences:
@@ -140,8 +147,6 @@ The Content Page has two View types that can be chosen, "Cards", and "List":
 [[images/admin.preferences.seo.png]]
 
 ####Preferences Security:
-The Security area is currently still be worked on.
-
 [[images/admin.preferences.security.png]]
 [Top](#top)
 
