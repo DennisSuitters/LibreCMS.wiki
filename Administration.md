@@ -140,30 +140,39 @@ The Messages area is currently still being worked on.
 [[images/admin.accounts.png]]
 
 ####Accounts Edit:
-[[images/admin.accounts.edit.png]]
+[[images/admin.accounts.edit.general.png]]
+
+#####Accounts Edit Image:
+[[images/admin.accounts.edit.images.png]]
+
+#####Accounts Edit Social:
+[[images/admin.accounts.edit.social.png]]
+
+#####Accounts Edit Settings:
+[[images/admin.accounts.edit.settings.png]]
 
 ####Accounts Settings:
 [[images/admin.accounts.settings.png]]
 [Top](#top)
 
 ###Preferences:
-####Preferences Theme:
+#####Preferences Theme:
 [[images/admin.preferences.theme.png]]
 
-####Preferences Contact:
+#####Preferences Contact:
 [[images/admin.preferences.contact.png]]
 
-####Preferences Interface:
+#####Preferences Interface:
 [[images/admin.preferences.interface.png]]
 
-####Preferences Banking:
+#####Preferences Banking:
 [[images/admin.preferences.banking.png]]
 
-####Preferences SEO:
+#####Preferences SEO:
 [[images/admin.preferences.seo.png]]
 
-####Preferences Security:
-[[images/admin.preferences.security.png]]
+#####Preferences Backup:
+[[images/admin.preferences.backup.png]]
 [Top](#top)
 
 ###Activity:
