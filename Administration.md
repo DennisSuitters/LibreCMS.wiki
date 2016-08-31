@@ -5,26 +5,27 @@ The Administration Area uses a Modified Bootstrap for styling.
 
 We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for the front end, and have purposely kept the styling from the Front End and Administration seperate so they don't conflict.
 
- * [Login Page](#login-page)
- * [Statistics Page](#statistics-page)
- * [Pages Page](#pages-page)
+ * [Login](#login)
+ * [Dashboard](#dashboard)
+  * [Dashboard Settings](#dashboard-settings)
+ * [Pages](#pages)
   * [Edit](#pages-edit)
- * [Content Page](#content-page)
-  * [Cards View](#content-cards-view)
-  * [List View](#content-list-view)
-  * [Edit Content Page](#content-edit)
+  * [Settings](#pages-settings)
+ * [Content](#content)
+  * [Content Edit](#content-edit)
+  * [Content Settings](#content-settings)
  * [Bookings Page](#bookings-page)
-  * [Calender View](#bookings-calendar-view)
-  * [List View](#bookings-list-view)
-  * [Edit Booking](#booking-edit)
+  * [Bookings Edit](#bookings-edit)
+  * [Bookings Settings](#bookings-settings)
  * [Orders](#orders)
-  * [Edit Order](#order-edit)
+  * [Orders Edit](#orders-edit)
+  * [Orders Settings](#orders-settings)
  * [Media](#media)
  * [Messages](#messages)
+  * [Messages Settings](#messages-settings)
  * [Accounts](#accounts)
-  * [Cards View](#account-cards-view)
-  * [List View](#account-list-view)
-  * [Edit Account](#account-edit)
+  * [Accounts Edit](#accounts-edit)
+  * [Accounts Settings](#accounts-settings)
  * [Preferences](#preferences)
   * [Theme](#preferences-theme)
   * [Contact](#preferences-contact)
@@ -34,17 +35,16 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
   * [Security](#preferences-security)
  * [Activity](#activity)
 
-###Login Page:
+###Login:
 [[images/admin.login.png]]
 [Top](#top)
 
-###Dashboard Page:
+###Dashboard:
 The Dashboard Page displays some information collected by LibreCMS, and if a Google Client ID is entered in the Dashboard Settings Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
-#### Dashboard:
 [[images/admin.dashboard.png]]
 
-#### Dashboard Settings:
+####Dashboard Settings:
 [[images/admin.dashboard.settings.png]]
 [Top](#top)
 
@@ -73,8 +73,6 @@ The Dashboard Page displays some information collected by LibreCMS, and if a Goo
 
 Content can be added using the "Add" button, and choosing the Content Type you wish to add. You will be taken to the Editing page for the newly created content:
 
-[[images/admin.content.add.png]]
-
 ####Content Edit:
 The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
 
@@ -100,9 +98,7 @@ The image below, indicates what is editable in the Content Page. Some sections d
 [[images/admin.content.settings.png]]
 [Top](#top)
 
-###Bookings Page:
-The Bookings Page as two View types that can be chosen, "Calendar", and "List":
-
+###Bookings:
 [[images/admin.bookings.png]]
 
 ####Bookings Edit:
