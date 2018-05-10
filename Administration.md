@@ -35,140 +35,140 @@ We've developed LibreCMS to be able to use any CSS/HTML/Javascript Framework for
   * [Security](#preferences-security)
  * [Activity](#activity)
 
-###Login:
+### Login:
 [[images/admin.login.png]]
 [Top](#top)
 
-###Dashboard:
+### Dashboard:
 The Dashboard Page displays some information collected by LibreCMS, and if a Google Client ID is entered in the Dashboard Settings Page, and Enabled, will display some Google Analytics Statistics, as shown below.
 
 [[images/admin.dashboard.png]]
 
-####Dashboard Settings:
+#### Dashboard Settings:
 [[images/admin.dashboard.settings.png]]
 [Top](#top)
 
-###Pages:
+### Pages:
 [[images/admin.pages.png]]
 
-####Pages Edit Content:
+#### Pages Edit Content:
 [[images/admin.pages.edit.content.png]]
 
-####Pages Edit Images:
+#### Pages Edit Images:
 [[images/admin.pages.edit.images.png]]
 
-####Pages Edit SEO:
+#### Pages Edit SEO:
 [[images/admin.pages.edit.seo.png]]
 
-####Pages Edit Settings:
+#### Pages Edit Settings:
 [[images/admin.pages.edit.settings.png]]
 
-####Pages Settings:
+#### Pages Settings:
 [[images/admin.pages.settings.png]]
 [Top](#top)
 
-###Content:
+### Content:
 
 [[images/admin.content.png]]
 
 Content can be added using the "Add" button, and choosing the Content Type you wish to add. You will be taken to the Editing page for the newly created content:
 
-####Content Edit:
+#### Content Edit:
 The image below, indicates what is editable in the Content Page. Some sections displayed depend on the Content Type, and done so mainly to remove confusion between Content Type's:
 
-#####Content Edit Content:
+##### Content Edit Content:
 [[images/admin.content.edit.content.png]]
 
-#####Content Edit Images:
+##### Content Edit Images:
 [[images/admin.content.edit.images.png]]
 
-#####Content Edit Comments:
+##### Content Edit Comments:
 [[images/admin.content.edit.comments.png]]
 
-#####Content Edit Reviews:
+##### Content Edit Reviews:
 [[images/admin.content.edit.reviews.png]]
 
-#####Content Edit SEO:
+##### Content Edit SEO:
 [[images/admin.content.edit.seo.png]]
 
-#####Content Edit Settings:
+##### Content Edit Settings:
 [[images/admin.content.edit.settings.png]]
 
-####Content Settings:
+#### Content Settings:
 [[images/admin.content.settings.png]]
 [Top](#top)
 
-###Bookings:
+### Bookings:
 [[images/admin.bookings.png]]
 
-####Bookings Edit:
+#### Bookings Edit:
 [[images/admin.bookings.edit.png]]
 
-####Bookings Settings:
+#### Bookings Settings:
 [[images/admin.bookings.settings.png]]
 [Top](#top)
 
-###Orders:
+### Orders:
 [[images/admin.orders.png]]
 
-####Orders Edit:
+#### Orders Edit:
 [[images/admin.orders.edit.png]]
 
-####Orders Settings:
+#### Orders Settings:
 [[images/admin.orders.settings.png]]
 
 [Top](#top)
 
-###Media:
+### Media:
 [[images/admin.media.png]]
 [Top](#top)
 
-###Messages:
+### Messages:
 The Messages area is currently still being worked on.
 
 [[images/admin.messages.png]]
 
-####Messages Settings:
+#### Messages Settings:
 [[images/admin.messages.settings.png]]
 [Top](#top)
 
-###Accounts:
+### Accounts:
 [[images/admin.accounts.png]]
 
-####Accounts Edit:
+#### Accounts Edit:
 [[images/admin.accounts.edit.general.png]]
 
-#####Accounts Edit Image:
+##### Accounts Edit Image:
 [[images/admin.accounts.edit.images.png]]
 
-#####Accounts Edit Social:
+##### Accounts Edit Social:
 [[images/admin.accounts.edit.social.png]]
 
-#####Accounts Edit Settings:
+##### Accounts Edit Settings:
 [[images/admin.accounts.edit.settings.png]]
 
-####Accounts Settings:
+#### Accounts Settings:
 [[images/admin.accounts.settings.png]]
 [Top](#top)
 
-###Preferences:
-#####Preferences Themes:
+### Preferences:
+##### Preferences Themes:
 [[images/admin.preferences.themes.png]]
 
-#####Preferences Contact:
+##### Preferences Contact:
 [[images/admin.preferences.contact.png]]
 
-#####Preferences Interface:
+##### Preferences Interface:
 [[images/admin.preferences.interface.png]]
 
-#####Preferences SEO:
+##### Preferences SEO:
 [[images/admin.preferences.seo.png]]
 
-#####Preferences Backup:
+##### Preferences Backup:
 [[images/admin.preferences.backup.png]]
 [Top](#top)
 
-###Activity:
+### Activity:
 The Activity Page is, essentially a simple Logs page that is stored in the Database, shows who edited Content Items, and in some cases allows Content Changes to be Reversed.
 
 [[images/admin.activity.png]]
